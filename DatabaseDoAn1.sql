@@ -1,6 +1,6 @@
-﻿CREATE DATABASE DinhThienTruong_DoAn1
+﻿CREATE DATABASE PhamVietAnh_DoAn1
 GO
-USE DinhThienTruong_DoAn1
+USE PhamVietAnh_DoAn1
 GO
 CREATE TABLE TheLoai (
     MaTheLoai CHAR(5) PRIMARY KEY,
