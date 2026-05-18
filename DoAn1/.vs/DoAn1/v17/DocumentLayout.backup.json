@@ -1,0 +1,396 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\dal data access layers\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|solutionrelative:dal data access layers\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|d:\\\u0111\u1ED3 \u00E1n 1\\doan1\\gui graphical user interface\\frmkhachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmkhachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B84CE0-AD1E-4044-93C4-F3DCCAF2095B}|BLL Business Logic Layer\\BLL Business Logic Layer.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\bll business logic layer\\bll_khachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B84CE0-AD1E-4044-93C4-F3DCCAF2095B}|BLL Business Logic Layer\\BLL Business Logic Layer.csproj|solutionrelative:bll business logic layer\\bll_khachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\dal data access layers\\dal_khachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|solutionrelative:dal data access layers\\dal_khachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74B8122-F680-4932-9126-EAAF3F42B1AA}|DTO Data Transfer Object\\DTO Data Transfer Object.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\dto data transfer object\\dto_khachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74B8122-F680-4932-9126-EAAF3F42B1AA}|DTO Data Transfer Object\\DTO Data Transfer Object.csproj|solutionrelative:dto data transfer object\\dto_khachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmkhachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmkhachhangthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\dal data access layers\\dal_hoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|solutionrelative:dal data access layers\\dal_hoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\dal data access layers\\dal_hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA034C9A-BBDD-4FA7-BDDD-CE28AA5A7826}|DAL Data Access Layers\\DAL Data Access Layers.csproj|solutionrelative:dal data access layers\\dal_hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B84CE0-AD1E-4044-93C4-F3DCCAF2095B}|BLL Business Logic Layer\\BLL Business Logic Layer.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\bll business logic layer\\bll_hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B84CE0-AD1E-4044-93C4-F3DCCAF2095B}|BLL Business Logic Layer\\BLL Business Logic Layer.csproj|solutionrelative:bll business logic layer\\bll_hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\truyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\truyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmhoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmhoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmhoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmhoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmhoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmnhaphang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmnhaphang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\gui graphical user interface\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A8D7DD2-913B-4BCE-8EFE-A3D8C1CFCB2A}|GUI Graphical User Interface\\GUI Graphical User Interface.csproj|solutionrelative:gui graphical user interface\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmKhachHangThanhVien.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmKhachHangThanhVien.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmKhachHangThanhVien.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmKhachHangThanhVien.cs [Design]",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmKhachHangThanhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:33:54.797Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmKhachHangThanhVien.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmKhachHangThanhVien.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmKhachHangThanhVien.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmKhachHangThanhVien.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmKhachHangThanhVien.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAqwKsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:36:04.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DataProvider.cs",
+              "RelativeDocumentMoniker": "DAL Data Access Layers\\DataProvider.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DataProvider.cs",
+              "RelativeToolTip": "DAL Data Access Layers\\DataProvider.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DAL_HoaDonBan.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DAL_HoaDonBan.cs",
+              "RelativeDocumentMoniker": "DAL Data Access Layers\\DAL_HoaDonBan.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DAL_HoaDonBan.cs",
+              "RelativeToolTip": "DAL Data Access Layers\\DAL_HoaDonBan.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBwAAADLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:56:34.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DAL_KhachHangThanhVien.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DAL_KhachHangThanhVien.cs",
+              "RelativeDocumentMoniker": "DAL Data Access Layers\\DAL_KhachHangThanhVien.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DAL_KhachHangThanhVien.cs",
+              "RelativeToolTip": "DAL Data Access Layers\\DAL_KhachHangThanhVien.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAhwDgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:02:49.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BLL_KhachHangThanhVien.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\BLL Business Logic Layer\\BLL_KhachHangThanhVien.cs",
+              "RelativeDocumentMoniker": "BLL Business Logic Layer\\BLL_KhachHangThanhVien.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\BLL Business Logic Layer\\BLL_KhachHangThanhVien.cs",
+              "RelativeToolTip": "BLL Business Logic Layer\\BLL_KhachHangThanhVien.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:08:57.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DTO_KhachHangThanhVien.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DTO Data Transfer Object\\DTO_KhachHangThanhVien.cs",
+              "RelativeDocumentMoniker": "DTO Data Transfer Object\\DTO_KhachHangThanhVien.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DTO Data Transfer Object\\DTO_KhachHangThanhVien.cs",
+              "RelativeToolTip": "DTO Data Transfer Object\\DTO_KhachHangThanhVien.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAzwCQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:08:24.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DAL_HoaDonNhap.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DAL_HoaDonNhap.cs",
+              "RelativeDocumentMoniker": "DAL Data Access Layers\\DAL_HoaDonNhap.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\DAL Data Access Layers\\DAL_HoaDonNhap.cs",
+              "RelativeToolTip": "DAL Data Access Layers\\DAL_HoaDonNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:56:53.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BLL_HoaDonBan.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\BLL Business Logic Layer\\BLL_HoaDonBan.cs",
+              "RelativeDocumentMoniker": "BLL Business Logic Layer\\BLL_HoaDonBan.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\BLL Business Logic Layer\\BLL_HoaDonBan.cs",
+              "RelativeToolTip": "BLL Business Logic Layer\\BLL_HoaDonBan.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:58:02.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmNhapHang.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmNhapHang.cs",
+              "ToolTip": "D:\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmHoaDonNhap.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHoaDonNhap.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmHoaDonNhap.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHoaDonNhap.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmHoaDonNhap.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAawKwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:38:32.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmThongKe.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmThongKe.cs",
+              "ToolTip": "D:\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmThongKe.cs [Design]",
+              "RelativeToolTip": "..\\..\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "truyen.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\truyen.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\truyen.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\truyen.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\truyen.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAuwHkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:33:32.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmBanHang.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmBanHang.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmBanHang.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmBanHang.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmBanHang.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAqwLoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:38:53.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmBanHang.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmBanHang.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmBanHang.cs",
+              "ToolTip": "D:\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmBanHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmBanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:39:06.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmNhapHang.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmNhapHang.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmNhapHang.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAvwB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:41:28.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmDangNhap.cs",
+              "ToolTip": "D:\\DoAn1\\GUI Graphical User Interface\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\DoAn1\\GUI Graphical User Interface\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmHoaDonNhap.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHoaDonNhap.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmHoaDonNhap.cs",
+              "ToolTip": "D:\\DoAn1\\GUI Graphical User Interface\\frmHoaDonNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\DoAn1\\GUI Graphical User Interface\\frmHoaDonNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmHoaDonBan.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHoaDonBan.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmHoaDonBan.cs",
+              "ToolTip": "D:\\DoAn1\\GUI Graphical User Interface\\frmHoaDonBan.cs [Design]",
+              "RelativeToolTip": "..\\..\\DoAn1\\GUI Graphical User Interface\\frmHoaDonBan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmHoaDonBan.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHoaDonBan.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmHoaDonBan.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHoaDonBan.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmHoaDonBan.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwEkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:37:33.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmNhapHang.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.Designer.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmNhapHang.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmNhapHang.Designer.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\frmNhapHang.Designer.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAuwBoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:29:51.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\Program.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\Program.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\Program.cs",
+              "RelativeToolTip": "GUI Graphical User Interface\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T16:12:14.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmNhanVien.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmNhanVien.cs",
+              "ToolTip": "E:\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-04-26T16:12:14.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmHome.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n 1\\DoAn1\\GUI Graphical User Interface\\frmHome.cs",
+              "RelativeDocumentMoniker": "GUI Graphical User Interface\\frmHome.cs",
+              "ToolTip": "E:\\DoAn1\\DoAn1\\GUI Graphical User Interface\\frmHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-04-26T16:12:14.581Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
